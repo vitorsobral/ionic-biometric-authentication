@@ -1,0 +1,33 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>Login</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-header collapse="condense">
+    <ion-toolbar>
+      <ion-title size="large">Login</ion-title>
+    </ion-toolbar>
+  </ion-header>
+
+  <div class="login-container">
+    <ion-card>
+      <ion-card-header>
+        <ion-card-title>Secure Authentication</ion-card-title>
+      </ion-card-header>
+      <ion-card-content>
+        <p>Sign in with your Auth0 account to access the app with biometric unlock on subsequent launches.</p>
+
+        <ion-button
+          expand="block"
+          (click)="login()"
+          [disabled]="isLoading"
+          color="primary">
+          <ion-spinner *ngIf="isLoading" name="crescent"></ion-spinner>
+          {{ isLoading ? 'Authenticating...' : 'Sign in with Auth0' }}
+        </ion-button>
+      </ion-card-content>
+    </ion-card>
+  </div>
+</ion-content>

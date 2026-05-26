@@ -1,0 +1,27 @@
+.login-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 20px;
+
+  ion-card {
+    width: 100%;
+    max-width: 400px;
+  }
+}
+
+ion-card-content {
+  p {
+    margin-bottom: 24px;
+    font-size: 14px;
+    color: var(--ion-color-medium);
+  }
+}
+
+ion-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}

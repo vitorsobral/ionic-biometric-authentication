@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "skills": {
+    "auth0-ionic-angular": {
+      "source": "auth0/agent-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/auth0/skills/auth0-ionic-angular/SKILL.md",
+      "computedHash": "81a03e97475d2202abb1771898fb1ba0c04aaf2a151ac97d48bd1f10ab866f47"
+    },
+    "auth0-quickstart": {
+      "source": "auth0/agent-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/auth0/skills/auth0-quickstart/SKILL.md",
+      "computedHash": "d06cc9b09263af432b97e90120b6a82075bd3c173fac1892d55ad133e3d41964"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "ionic-biometric-authentication",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular",
+  "package": {
+    "name": "ionic-biometric-authentication"
+  },
+  "defaultProject": "ionic-biometric-authentication"
+}
